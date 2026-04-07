@@ -1,0 +1,9 @@
+{
+  "task_type": "meeting_summary",
+  "source": "n8n_webhook",
+  "input_text": "Team sync notes: Maya will prepare the client summary by 2026-04-12. Ken will review the draft before sending it to the client. The team agreed that pricing questions should be captured in the summary.",
+  "metadata": {
+    "channel": "webhook",
+    "request_id": "demo-request-001"
+  }
+}
