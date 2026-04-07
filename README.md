@@ -1,4 +1,4 @@
-# ai_automation_demo
+# vm_automation
 
 ## Project Overview
 
